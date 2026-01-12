@@ -1,11 +1,12 @@
-Et lite program i Node.js/Express API for å sette meg inn i autentisering og autorisasjon med JWT og brukerroller.
+Et lite Node.js/Express-prosjekt for å forstå hvordan innlogging og tilgangskontroll med JWT fungerer.
 Programmet:
-- logger inn brukere fra en lokal JSON-fil
-- lager JWT token med bruker id og rolle
-- har egne ruter for alle brukere og for admin
-- bruker middleware for å sjekke token og rolle
-- kan testes med test.js
-- api testes direkte med thunder client el.
+- Leser brukere fra en lokal JSON-fil (brukere.json)
+- Logger inn brukere og genererer et JWT-token med brukerens ID og rolle
+   Bruker middleware for å:
+    Sjekke at brukeren er innlogget (har gyldig token)
+    Sjekke at brukeren har riktig rolle for å få tilgang til bestemte ruter
+- Har egne endepunkter for innlogging, profil og admin-rute
+- Enkelt testskript for å sjekke funksjoner i koden (test.js)
 
 Bruk
 Klon repoet og installer pakker:
